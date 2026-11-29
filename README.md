@@ -90,7 +90,7 @@ Then open `index.html` in your browser — no build tools needed! 🎉
 
 ## 📞 Contact
 
-📧 **muhammadyasirjabbarr@gmail.com** &nbsp;|&nbsp; 💬 **03258746680** &nbsp;|&nbsp; 📍 **Pakistan**
+📧 **muhammadyasirjabbarr@gmail.com** &nbsp;|&nbsp; 📍 **Islamabad, Pakistan**
 
 ---
 
